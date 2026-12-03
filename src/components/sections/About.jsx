@@ -47,7 +47,7 @@ function About() {
 
                 <a
                   href={profile.cvFile}
-                  download="Bilal_Kocakaplan_CV.pdf"
+                  download="BILAL_KOCAKAPLAN_CV.pdf"
                   className="btn btn-primary btn-sm"
                   style={{ width: '100%' }}
                 >

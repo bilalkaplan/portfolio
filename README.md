@@ -69,7 +69,7 @@ Form, `.env` dosyası tanımlı değilken çevrimdışı gönderim simülasyonu 
 ```text
 portfolyo/
 ├── public/
-│   ├── Bilal_Kocakaplan_CV.pdf        # İndirilebilir gerçek Europass PDF CV
+│   ├── BILAL_KOCAKAPLAN_CV.pdf        # İndirilebilir gerçek Europass PDF CV
 │   ├── favicon.png                    # Profil fotoğrafından üretilmiş yuvarlak favicon
 │   └── images/
 │       ├── profile.jpg                # Profil fotoğrafı
