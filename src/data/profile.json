@@ -154,6 +154,12 @@
   },
   "certifications": [
     {
+      "name_tr": "Youthpass Sertifikası: BREATHE (Erasmus+)",
+      "name_en": "Youthpass Certificate: BREATHE (Erasmus+ Youth Exchange)",
+      "issuer": "European Union Erasmus+ / EPIONE",
+      "date": "11/2026"
+    },
+    {
       "name_tr": "Microsoft AI Innovators Staj Programı Tamamlama Sertifikası",
       "name_en": "Certificate of Completion: Microsoft AI Innovators Internship Program",
       "issuer": "Microsoft Türkiye",
