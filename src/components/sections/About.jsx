@@ -112,7 +112,8 @@ function About() {
                   {profile.experience.map((exp) => (
                     <div key={exp.company} className="timeline-item">
                       <span className="timeline-period">
-                        {isEn ? exp.period_en : exp.period} · {exp.location}
+                        {isEn ? exp.period_en : exp.period} ·{' '}
+                        {isEn ? exp.location_en || exp.location : exp.location}
                       </span>
                       <h3 className="timeline-title">
                         {isEn ? exp.role_en : exp.role}

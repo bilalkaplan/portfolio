@@ -10,7 +10,7 @@
 - **Ana Sayfa (Hero Section):** Claude Monet'nin *Impression, Sunrise* (1872, Public Domain) tablosu üzerinde sade akademik yerleşim, profil fotoğrafı, ad-soyad ve unvan, tanıtım yazısı, sosyal medya bağlantıları, PDF formatında **CV İndir** butonu, ilgi alanları, eğitim özeti ve öne çıkan projeler.
 - **Hakkımda (`/hakkimda`):** Detaylı biyografi, eğitim bilgileri, Microsoft Türkiye Yapay Zeka staj deneyimi, topluluk liderliği ve gönüllülük (HSD, İstanbul Veri Topluluğu, TOG, Ketojeminik), Erasmus+ uluslararası deneyimleri, akademik bildiri, sertifikalar ve hobiler.
 - **Yetenekler (`/yetenekler`):** 4 kategori altında 16 teknik beceri, teknoloji ikonları, seviye göstergeli `SkillBar` bileşenleri, kategori filtreleme, dil becerileri ve kişisel yetkinlikler.
-- **Projeler (`/projeler`):** 7 gerçek proje, 2 sütunlu galeri düzeni, kategoriye ve teknolojiye göre (örn. `React`, `Python`, `PyTorch`, `SQL`) çift yönlü filtreleme, GitHub / canlı demo bağlantıları ve detaylı **Modal** inceleme penceresi.
+- **Projeler (`/projeler`):** 8 gerçek proje, 2 sütunlu galeri düzeni, kategoriye ve teknolojiye göre (örn. `React`, `Python`, `PyTorch`, `SQL`) çift yönlü filtreleme, GitHub / canlı demo bağlantıları ve detaylı **Modal** inceleme penceresi.
 - **İletişim (`/iletisim`):** Kontrollü bileşenlerle hazırlanmış, alan bazlı validasyona sahip iletişim formu; Web3Forms API ile gerçek e-posta gönderimi ve çevrimdışı ortamlar için otomatik simülasyon yedeği.
 - **Dark / Light Tema (`ThemeContext`):** Navbar üzerindeki `ThemeToggle` ile anlık tema değişimi, CSS değişkenleri ve geçiş animasyonları, `localStorage` (`theme` anahtarı) ile kalıcılık.
 - **Çoklu Dil Desteği TR / EN (`LanguageContext`):** `tr.json` ve `en.json` sözlükleri, `t()` / `translate()` çeviri fonksiyonu, `localStorage` (`language` anahtarı) ile kalıcılık.
@@ -101,7 +101,7 @@ portfolyo/
 │   ├── data/
 │   │   ├── profile.json               # Kişisel, eğitim, deneyim ve iletişim verileri
 │   │   ├── skills.json                # Kategorilere ayrılmış yetenek verileri
-│   │   ├── projects.json              # 7 gerçek proje verisi
+│   │   ├── projects.json              # 8 gerçek proje verisi
 │   │   └── locales/
 │   │       ├── tr.json                # Türkçe dil dosyası
 │   │       └── en.json                # İngilizce dil dosyası

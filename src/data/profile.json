@@ -64,6 +64,7 @@
       "period": "Yaz 2026",
       "period_en": "Summer 2026",
       "location": "İstanbul, Türkiye",
+      "location_en": "Istanbul, Türkiye",
       "highlights_tr": [
         "Seçici Microsoft AI Innovators Yaz Staj Programı kapsamında ~1.600 otel verisi üzerinde hassas bilgi erişimi sağlayan, LLM ve vektör veritabanı tabanlı 'Travelmind' RAG mimarisini geliştirdim.",
         "Avusturya elektrik şebekesine odaklanan çok çözünürlüklü ENTSO-E veri setleriyle yenilenebilir enerji tahmini için PyTorch, GRU ve LSTM tabanlı derin öğrenme zaman serisi modelleri eğittim.",
