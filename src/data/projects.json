@@ -203,5 +203,34 @@
     "githubUrl": "https://github.com/bilalkaplan/portfolio",
     "demoUrl": "https://bilalkocakaplan.vercel.app",
     "isFeatured": false
+  },
+  {
+    "id": 8,
+    "title": "RumeliSepeti — Online Restoran Sipariş Sistemi",
+    "title_en": "RumeliSepeti — Online Restaurant Ordering System",
+    "description": "React Router, CartContext ve Local Storage ile geliştirilmiş; porsiyon/ekstra seçimi, kupon indirimi, validasyonlu sipariş formu ve tekrar sipariş özellikli yemek sipariş uygulaması.",
+    "description_en": "Online restaurant ordering web application built with React Router, CartContext and Local Storage, featuring portion and extra customization, coupon codes, validated checkout and reorder workflows.",
+    "details_tr": "6 kategoride 24 üründen oluşan restoran menüsü, kategori ve arama filtreleri, fiyata göre sıralama, ürün detayında porsiyon/ekstra malzeme ve besin değerleri gösterimi sunar. CartContext üzerinden varyant bazlı sepet yönetimi, KDV/kupon hesaplama, kontrollü sipariş formu validasyonu ve Local Storage'da kalıcı sipariş geçmişi içerir.",
+    "details_en": "Features a 24-item menu across 6 categories with category and search filtering, price sorting, nutrition details and customizable portions and extras. Powered by CartContext for variant-aware cart state, tax and coupon calculations, controlled checkout form validation and persistent order history in Local Storage.",
+    "highlights_tr": [
+      "CartContext ve Local Storage ile varyant bazlı sepet ve sipariş geçmişi",
+      "Yüzde ve sabit tutarlı kupon doğrulama (YENI20, RUMELI50, TATLI15)",
+      "Validasyonlu teslimat/adres/ödeme formu ve tek tıkla Tekrar Sipariş Ver"
+    ],
+    "highlights_en": [
+      "Variant-aware cart and persistent order history via CartContext & Local Storage",
+      "Percentage and fixed coupon validation with minimum order thresholds",
+      "Validated checkout flow with programmatic redirect and one-click reorder"
+    ],
+    "image": "/images/projects/rumelisepeti.svg",
+    "technologies": ["React", "JavaScript", "CSS", "React Router", "Context API"],
+    "category": "Frontend",
+    "categoryKey": "frontend",
+    "date": "2026",
+    "role_tr": "Frontend Geliştirici",
+    "role_en": "Frontend Developer",
+    "githubUrl": "https://github.com/bilalkaplan/rumelisepeti",
+    "demoUrl": "https://rumelisepeti.vercel.app",
+    "isFeatured": false
   }
 ]
